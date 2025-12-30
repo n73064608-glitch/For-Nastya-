@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Для Насті ✨</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600&family=Great+Vibes&display=swap');
+
+body {
+  margin: 0;
+  background: radial-gradient(circle at top, #1b1f3b, #05050a);
+  overflow: hidden;
+  font-family: 'Playfair Display', serif;
+  color: #fff;
+}
+
+/* Snow */
+.snow {
+  position: fixed;
+  top: -10px;
+  width: 6px;
+  height: 6px;
+  background: white;
+  border-radius: 50%;
+  opacity: 0.6;
+  animation: fall linear infinite;
+}
+@keyframes fall {
+  to { transform: translateY(110vh); }
+}
+
+/* Envelope */
+#envelope {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+}
+
+.env {
+  width: 280px;
+  height: 180px;
+  background: #f3f3f3;
+  border-radius: 8px;
+  position: relative;
+}
+
+.env:before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-top: 90px solid #e0e0e0;
+  border-left: 140px solid transparent;
+  border-right: 140px solid transparent;
+  transform-origin: top;
+  transition: 1s;
+}
+
+.open .env:before {
+  transform: rotateX(180deg);
+}
+
+/* Heart */
+.heart {
+  position: absolute;
+  font-size: 24px;
+  opacity: 0;
+  animation: heart 2s forwards;
+}
+@keyframes heart {
+  0% { transform: translateY(0); opacity: 0; }
+  30% { opacity: 1; }
+  100% { transform: translateY(-80px); opacity: 0; }
+}
+
+/* Card */
+#card {
+  display: none;
+  position: absolute;
+  inset: 0;
+  padding: 30px 20px;
+  overflow-y: auto;
+  animation: fadeIn 2s forwards;
+}
+
+.card-inner {
+  max-width: 720px;
+  margin: auto;
+  background: rgba(0,0,0,0.55);
+  border-radius: 20px;
+  padding: 30px;
+  box-shadow: 0 0 40px rgba(255,255,255,0.15);
+  animation: breathe 6s ease-in-out infinite;
+}
+
+@keyframes breathe {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.01); }
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 46px;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+p {
+  line-height: 1.7;
+  margin-bottom: 18px;
+  opacity: 0;
+  animation: textIn 1.2s forwards;
+}
+
+@keyframes textIn {
+  to { opacity: 1; }
+}
+
+.handwrite {
+  font-family: 'Great Vibes', cursive;
+  font-size: 30px;
+  text-align: center;
+}
+
+.photo {
+  margin-top: 25px;
+  text-align: center;
+}
+.photo img {
+  max-width: 100%;
+  border-radius: 16px;
+  box-shadow: 0 0 30px rgba(255,255,255,0.25);
+  animation: zoom 6s ease-in-out infinite;
+}
+@keyframes zoom {
+  0%,100% { transform: scale(1); }
+  50% { transform: scale(1.03); }
+}
+</style>
+</head>
+
+<body>
+
+<audio id="music" loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/10/30/audio_8b1c8f9a60.mp3" type="audio/mpeg">
+</audio>
+
+<div id="envelope">
+  <div class="env"></div>
+</div>
+
+<div id="card">
+  <div class="card-inner">
+    <h1>Настя 🤍</h1>
+
+    <p><b>Тссс… це для особливої людини 🤍<br>
+    З любов’ю ✨<br>
+    Відкрий, щоб побачити маленьку магію…</b></p>
+
+    <p>Дорога Настю, у цей Новий рік я хочу побажати тобі саме того, що робить життя по-справжньому світлим, теплим і наповненим сенсом.</p>
+
+    <p>Нехай 2026 рік стане для тебе добрим і чарівним. Нехай кожен новий день приносить тобі нові приводи для усмішки, приємні дрібниці й відчуття, що все складається саме так, як потрібно. Нехай мрії здійснюються легко — інколи навіть швидше, ніж ти встигаєш їх загадувати.</p>
+
+    <p>Бажаю тобі міцного здоров’я, щоб сили завжди були з тобою, щоб ти відчувала себе бадьорою, сповненою енергії й натхнення робити те, що тобі справді до душі.</p>
+
+    <p>Нехай поруч будуть люди, які щиро люблять тебе й підтримують у будь-якій ситуації. Нехай серце наповнюється теплом від добрих слів, щирих обіймів і моментів, які хочеться згадувати з усмішкою.</p>
+
+    <p>Хочу, щоб усі негаразди цього року залишилися позаду. Нехай новий рік стане для тебе другим подихом, новим початком і новою сторінкою. А якщо на твоєму шляху з’являться труднощі — пам’ятай, ти сильна. Я в тебе вірю 🤍</p>
+
+    <p>У цей Новий рік мені особливо хочеться сказати тобі «дякую». Дякую за твої повідомлення у важкі моменти, за підтримку й тепло, які ти дарувала саме тоді, коли це було найбільше потрібно. Ти ніби відчувала, коли варто написати, і твої слова допомагали не загубитися серед складних думок.</p>
+
+    <p>Дякую тобі за те світло, яке ти приносиш у життя, навіть якщо інколи між нами кілометри.</p>
+
+    <p>У 2026 році бажаю тобі, щоб кожен день відчувався як маленьке свято: щоб прокидатися з гарним настроєм, щоб навколо були хороші новини, щоб серце було спокійним, а душа — щасливою.</p>
+
+    <p class="handwrite">Обіймаю тебе через усі кілометри 🤍</p>
+
+    <div class="photo">
+      <img src="https://i.postimg.cc/K8JwxH70/IMG-2513.jpg" alt="Настя">
+    </div>
+
+    <p class="handwrite">З Новим 2026 роком ✨</p>
+  </div>
+</div>
+
+<script>
+const env = document.getElementById('envelope');
+const card = document.getElementById('card');
+const music = document.getElementById('music');
+
+env.addEventListener('click', () => {
+  env.classList.add('open');
+
+  const heart = document.createElement('div');
+  heart.className = 'heart';
+  heart.innerHTML = '💌';
+  env.appendChild(heart);
+
+  setTimeout(() => {
+    env.style.display = 'none';
+    card.style.display = 'block';
+    music.volume = 0.25;
+    music.play();
+  }, 1200);
+});
+
+// Snow
+for (let i = 0; i < 60; i++) {
+  const s = document.createElement('div');
+  s.className = 'snow';
+  s.style.left = Math.random() * 100 + 'vw';
+  s.style.animationDuration = 5 + Math.random() * 5 + 's';
+  s.style.opacity = Math.random();
+  document.body.appendChild(s);
+}
+</script>
+
+</body>
+</html>
